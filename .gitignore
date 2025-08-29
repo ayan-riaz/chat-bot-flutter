@@ -1,3 +1,6 @@
+# ignore environment files
+.env
+
 # Miscellaneous
 *.class
 *.log
